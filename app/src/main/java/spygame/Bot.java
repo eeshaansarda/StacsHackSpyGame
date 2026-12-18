@@ -17,7 +17,7 @@ public class Bot extends ListenerAdapter
     Game currentGame;
 
     public static void main(String[] args) throws LoginException {
-        String token = System.getEnv("DISCORD_BOT_TOKEN");
+        String token = System.getenv("DISCORD_BOT_TOKEN");
         JDABuilder.createDefault(token)
                 .enableIntents(GatewayIntent.GUILD_MEMBERS)
                 .enableIntents(GatewayIntent.GUILD_PRESENCES)
